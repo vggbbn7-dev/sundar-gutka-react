@@ -1,4 +1,4 @@
-package com.WahegurooNetwork.SundarGutka.Notification.Service;
+package com.khalsaphoti.app.Notification.Service;
 
 import android.content.Intent;
 import android.os.Bundle;

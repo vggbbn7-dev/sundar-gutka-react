@@ -1,4 +1,4 @@
-package com.WahegurooNetwork.SundarGutka;
+package com.khalsaphoti.app;
 
 import android.content.Intent;
 import android.os.Bundle;

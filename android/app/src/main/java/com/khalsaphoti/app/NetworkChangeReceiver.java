@@ -1,4 +1,4 @@
-package com.WahegurooNetwork.SundarGutka;
+package com.khalsaphoti.app;
 
 import android.app.ActivityManager;
 import android.content.BroadcastReceiver;
@@ -8,7 +8,7 @@ import android.net.ConnectivityManager;
 import android.net.NetworkInfo;
 import android.util.Log;
 
-import com.WahegurooNetwork.SundarGutka.Notification.Service.NotificationService;
+import com.khalsaphoti.app.Notification.Service.NotificationService;
 import com.facebook.react.HeadlessJsTaskService;
 
 import java.util.List;

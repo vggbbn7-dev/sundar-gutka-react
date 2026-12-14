@@ -1,4 +1,4 @@
-package com.WahegurooNetwork.SundarGutka
+package com.khalsaphoti.app
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
