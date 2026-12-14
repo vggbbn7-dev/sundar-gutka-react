@@ -1,6 +1,6 @@
 ---
 name: 💡 Feature Request
-about: Suggest an idea for Sundar Gutka
+about: Suggest an idea for Khalsa Photi
 title: "[FEATURE] "
 labels: ["enhancement"]
 assignees: ""

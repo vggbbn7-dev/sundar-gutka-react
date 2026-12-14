@@ -6,7 +6,7 @@ const STRINGS = new LocalizedStrings({
     ABOUT_WELCOME: "We welcome your comments, suggestions, and corrections!",
     ABOUT_HELP: "For information, suggestions, or help, visit us at",
     ABOUT_RESPECT: "Please respectfully cover your head and remove your shoes when using this app.",
-    ABOUT_SG: "Sundar Gutka utilizes",
+    ABOUT_SG: "Khalsa Photi utilizes",
     ABOUT_OPEN_SOURCE:
       "- the open source gurbani database and api used in many gurbani applications, such as SikhiToTheMax.",
     ABOUT_PARDON: "Bhul Chuk Maaf!",
@@ -18,7 +18,7 @@ const STRINGS = new LocalizedStrings({
     bani_length_alert_1:
       "Throughout the past few centuries, there have been many different “sampardhas” or “jathas” that have been conceived from the core concepts of Sikhi and Gurmat. These sampardhas often have different opinions and thoughts about some aspects of Sikh history, Gurbani and Rehat, but still fall collectively under the united Khalsa Panth and, most importantly, the Akaal Takht. The Akaal Takht is the highest order and institution that all Sikhs adhere to.",
     bani_length_alert_2:
-      "These differences have also brought about different recommendations about compiled Baanis and the Paath (prayers) that we read on a daily basis which makes it difficult to create a single Sundar Gutka app with a single version of Paath that would satisfy everyone.",
+      "These differences have also brought about different recommendations about compiled Baanis and the Paath (prayers) that we read on a daily basis which makes it difficult to create a single Khalsa Photi app with a single version of Paath that would satisfy everyone.",
     bani_length_alert_3:
       "We therefore have created the option to select lengths of what Paath you do that apply to four of the main Banis read most often. These have been structured in relation to length but all have a minimum of the SGPC standard or fall under the Akaal Takht. We do not include any versions that are by sampardhas excommunicated by the Akaal Takht as a standard.",
     bani_length_alert_4:
@@ -56,7 +56,7 @@ const STRINGS = new LocalizedStrings({
     english: "English",
     es_translations: "Spanish Translations",
     exit: "Exit",
-    exit_sundar_gutka: "Exit Sundar Gutka",
+    exit_sundar_gutka: "Exit Khalsa Photi",
     extra_large: "Extra Large",
     extra_long: "Extra Long",
     extra_small: "Extra Small",
@@ -102,7 +102,7 @@ const STRINGS = new LocalizedStrings({
     show_vishraams: "Show Vishraams",
     small_default: "Small (default)",
     sttm2: "STTM 2",
-    SUNDAR_GUTKA: "Sundar Gutka",
+    SUNDAR_GUTKA: "Khalsa Photi",
     tap_more_info: "Tap here for more information",
     time_for: "Time for",
     translations: "Translations",
@@ -429,7 +429,7 @@ const STRINGS = new LocalizedStrings({
     ABOUT_HELP: "Pour des informations, des suggestions ou de l'aide, visitez-nous à",
     ABOUT_RESPECT:
       "Veuillez vous couvrir la tête et retirer vos chaussures par respect lorsque vous utilisez cette application.",
-    ABOUT_SG: "Sundar Gutka utilise",
+    ABOUT_SG: "Khalsa Photi utilise",
     ABOUT_OPEN_SOURCE:
       "- la base de données open source gurbani et l'api utilisées dans de nombreuses applications gurbani, telles que SikhiToTheMax.",
     ABOUT_PARDON: "Pardonnez les erreurs [Boule Chouc Màf]",
@@ -441,7 +441,7 @@ const STRINGS = new LocalizedStrings({
     bani_length_alert_1:
       "Au cours des derniers siècles, il y a eu de nombreux «sampardhas» ou «jathas» différents qui ont été conçus à partir des concepts fondamentaux du Sikhi et du Gurmat. Ces sampardhas ont souvent des opinions différentes sur certains aspects de l'histoire sikh, Gurbani et Rehat, mais relèvent toujours collectivement du Khalsa Panth uni et, plus important encore, de l'Akal Takht. L'Akaal Takht est l'ordre le plus élevé et est la plus haute institution à laquelle tous les Sikhs adhèrent.",
     bani_length_alert_2:
-      "Ces différences ont également entraîné différentes recommandations sur les Baanis compilés et le Paath (prières) que nous lisons quotidiennement, ce qui rend difficile la création d'une seule application Sundar Gutka avec une seule version de Paath qui satisferait tout le monde.",
+      "Ces différences ont également entraîné différentes recommandations sur les Baanis compilés et le Paath (prières) que nous lisons quotidiennement, ce qui rend difficile la création d'une seule application Khalsa Photi avec une seule version de Paath qui satisferait tout le monde.",
     bani_length_alert_3:
       "Nous avons donc créé l'option de sélectionner les longueurs de ce que vous faites. Cette option s'applique à quatre des principaux Banis lus le plus souvent. Celles-ci ont été structurées en fonction de la longueur, mais toutes ont un minimum de la norme SGPC ou relèvent de l'Akaal Takht. En tant que norme, nous n'incluons aucune version par sampardhas excommuniée par l'Akaal Takht.",
     bani_length_alert_4:
@@ -480,7 +480,7 @@ const STRINGS = new LocalizedStrings({
     english: "Anglais",
     es_translations: "Traductions en castillan",
     exit: "Sortir",
-    exit_sundar_gutka: "Sortir de Sundar Gutka",
+    exit_sundar_gutka: "Sortir de Khalsa Photi",
     extra_large: "Très grande",
     extra_long: "Très longue",
     extra_small: "Très petite",
@@ -526,7 +526,7 @@ const STRINGS = new LocalizedStrings({
     show_vishraams: "Afficher Vishraams",
     small_default: "Petite (défaut)",
     sttm2: "STTM 2",
-    SUNDAR_GUTKA: "Sundar Gutka",
+    SUNDAR_GUTKA: "Khalsa Photi",
     tap_more_info: "",
     time_for: "Il est temps de",
     translations: "Traductions",
@@ -575,7 +575,7 @@ const STRINGS = new LocalizedStrings({
     ABOUT_HELP: "Per informazioni, suggerimenti o aiuto, visitare il sito Web",
     ABOUT_RESPECT:
       "Si prega di coprire la testa e rimuovere le scarpe per rispetto quando si utilizza questa app.",
-    ABOUT_SG: "Sundar Gutka utilizza",
+    ABOUT_SG: "Khalsa Photi utilizza",
     ABOUT_OPEN_SOURCE:
       "- il database gurbani open source e API utilizzati in molte applicazioni gurbani, come SikhiToTheMax.",
     ABOUT_PARDON: "Perdona gli errori [Bùll Ciùc Màf]",
@@ -587,7 +587,7 @@ const STRINGS = new LocalizedStrings({
     bani_length_alert_1:
       "Nel corso degli ultimi secoli, ci sono stati molti ”sampardhas” o ”jathas” diversi che sono stati concepiti dai concetti fondamentali di Sikhi e della Gurmat. Questi esempi hanno spesso opinioni e pensieri diversi su alcuni aspetti della storia dei Sikh, Gurbani e Rehat. Cadono ancora sotto l'unione di Khalsa Panth e, soprattutto, di Akaal Takht. L'Akaal Takht è il più alto ordine e istituzione a cui tutti i sikh aderiscono.",
     bani_length_alert_2:
-      "Queste differenze hanno anche portato a diverse raccomandazioni a proposito delle Baani compilate e Paath (preghiere) che leggiamo quotidianamente, il che rende difficile creare una singola app Sundar Gutka con un'unica versione di Paath in grado di soddisfare tutti.",
+      "Queste differenze hanno anche portato a diverse raccomandazioni a proposito delle Baani compilate e Paath (preghiere) che leggiamo quotidianamente, il che rende difficile creare una singola app Khalsa Photi con un'unica versione di Paath in grado di soddisfare tutti.",
     bani_length_alert_3:
       "Pertanto abbiamo offerto la possibilità di selezionare le lunghezze di ciò che fai Paath che si applica a quattro deile Bani principale lette più spesso. Queste sono state strutturate in relazione alla lunghezza ma tutte hanno un minimo dello standard SGPC o rientrane nell'Akaal Takht. Come standard, non includiamo alcuna versione di sampardhas che sono stati scomunicati dall'Akaal Takht.",
     bani_length_alert_4:
@@ -670,7 +670,7 @@ const STRINGS = new LocalizedStrings({
     show_vishraams: "Mostra Vishraams",
     small_default: "Piccola (default)",
     sttm2: "SSTM 2",
-    SUNDAR_GUTKA: "Sundar Gutka",
+    SUNDAR_GUTKA: "Khalsa Photi",
     tap_more_info: "",
     time_for: "È l'ora di",
     translations: "Traduzioni",
@@ -718,7 +718,7 @@ const STRINGS = new LocalizedStrings({
     ABOUT_HELP: "Para información, sugerencias o ayuda, visite",
     ABOUT_RESPECT:
       "Por respeto, cúbrase la cabeza y quítense los zapatos cuando uses esta aplicación.",
-    ABOUT_SG: "Sundar Gutka utiliza",
+    ABOUT_SG: "Khalsa Photi utiliza",
     ABOUT_OPEN_SOURCE:
       "- la base de datos de código abierto de Gurbani y la API utilizada en muchas aplicaciones de Gurbani, como SikhiToTheMax.",
     ABOUT_PARDON: "Que se perdone los errores [Búl Chúk Máf]",
@@ -730,7 +730,7 @@ const STRINGS = new LocalizedStrings({
     bani_length_alert_1:
       "A lo largo de los últimos siglos, ha habido muchos ”sampardhas” o ”jathas” diferentes que se han concebido a partir de los conceptos centrales de Sikhi y Gurmat.  Estos sampardhas a menudo tienen diferentes opiniones y pensamientos sobre algunos aspectos de la historia sikh, Gurbani y Rehat, pero aún caen colectivamente bajo el Khalsa Panth unido y, lo más importante, el Akaal Takht.El Akaal Takht es el más alto orden e institución a la que se adhieren todos los sikhs.",
     bani_length_alert_2:
-      "Estas diferencias también han dado lugar a diferentes recomendaciones sobre Baanis y Paath (oraciones) compiladas que leemos a diario, lo que dificulta la creación de una sola aplicación Sundar Gutka con una única versión de Paath que satisfaga a todos.",
+      "Estas diferencias también han dado lugar a diferentes recomendaciones sobre Baanis y Paath (oraciones) compiladas que leemos a diario, lo que dificulta la creación de una sola aplicación Khalsa Photi con una única versión de Paath que satisfaga a todos.",
     bani_length_alert_3:
       "Por lo tanto, hemos creado la opción de seleccionar longitudes de lo que hace Paath que se aplica a cuatro de los principales Banis leídos con mayor frecuencia. Estos se han estructurado en relación con la longitud, pero todos tienen un mínimo del estándar SGPC o caen bajo el Akaal Takht. Como estándar, no incluimos ninguna versión que sea realizada por sampardhas excomulgada por el Akaal Takht.",
     bani_length_alert_4:
@@ -814,7 +814,7 @@ const STRINGS = new LocalizedStrings({
     show_vishraams: "Muestra Vishraams",
     small_default: "Pequeña (predeterminados)",
     sttm2: "STTM 2",
-    SUNDAR_GUTKA: "Sundar Gutka",
+    SUNDAR_GUTKA: "Khalsa Photi",
     tap_more_info: "",
     time_for: "Es ora de",
     translations: "Traducciones",

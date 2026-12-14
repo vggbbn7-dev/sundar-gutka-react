@@ -11,7 +11,7 @@ class AppDelegate: RCTAppDelegate {
     if FirebaseApp.app() == nil {
       FirebaseApp.configure()
     }
-    self.moduleName = "SundarGutka"
+    self.moduleName = "KhalsaPhoti"
     self.dependencyProvider = RCTAppDependencyProvider()
  
     // You can add your custom initial props in the dictionary below.

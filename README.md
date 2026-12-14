@@ -1,4 +1,4 @@
-# sundar-gutka-react
+# Khalsa Photi
 
 ### Getting Started
 

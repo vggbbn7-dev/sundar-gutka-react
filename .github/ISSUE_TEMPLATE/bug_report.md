@@ -1,6 +1,6 @@
 ---
 name: 🐛 Bug Report
-about: Create a report to help us improve Sundar Gutka
+about: Create a report to help us improve Khalsa Photi
 title: "[BUG] "
 labels: ["bug"]
 assignees: ""
