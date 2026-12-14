@@ -34,8 +34,8 @@
                             </imageView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="Bcu-3y-fUS" />
-                        <color key="backgroundColor" red="0.97647058823529409" green="0.72549019607843135"
-                            blue="0.047058823529411764" alpha="1" colorSpace="custom" customColorSpace="displayP3" />
+                        <color key="backgroundColor" red="0.99215686274509807" green="0.76078431372549016"
+                            blue="0.062745098039215685" alpha="1" colorSpace="custom" customColorSpace="displayP3" />
                         <constraints>
                             <constraint firstItem="083-jd-HN7" firstAttribute="centerY" secondItem="Ze5-6b-2t3"
                                 secondAttribute="centerY" id="Kzf-hd-nYn" />
